@@ -1,0 +1,4 @@
+add_executable(without_factory_method without_factory_method.cpp)
+add_executable(with_factory_method_virtual with_factory_method_virtual.cpp)
+add_executable(with_factory_method_nttp with_factory_method_nttp.cpp)
+add_executable(with_factory_method_deducing_this with_factory_method_deducing_this.cpp)

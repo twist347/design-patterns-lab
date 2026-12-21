@@ -1,0 +1,4 @@
+add_executable(without_adapter without_adapter.cpp)
+add_executable(with_adapter_virtual with_adapter_virtual.cpp)
+add_executable(with_adapter_function with_adapter_function.cpp)
+add_executable(with_adapter_template with_adapter_template.cpp)

@@ -1,0 +1,2 @@
+add_executable(without_decorator without_decorator.cpp)
+add_executable(with_decorator_virtual with_decorator_virtual.cpp)

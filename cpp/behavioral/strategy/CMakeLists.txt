@@ -1,0 +1,4 @@
+add_executable(without_strategy without_strategy.cpp)
+add_executable(with_strategy with_strategy.cpp)
+add_executable(with_strategy_virtual with_strategy_virtual.cpp)
+add_executable(with_strategy_template with_strategy_template.cpp)

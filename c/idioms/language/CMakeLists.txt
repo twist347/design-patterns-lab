@@ -1,0 +1,5 @@
+add_executable(array_size array_size.c)
+add_executable(sizeof_ptr sizeof_ptr.c)
+add_executable(named_args named_args.c)
+add_executable(out_params out_params.c)
+add_executable(enum_lookup enum_lookup.c)

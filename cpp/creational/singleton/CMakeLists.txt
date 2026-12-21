@@ -1,0 +1,3 @@
+add_executable(without_singleton without_singleton.cpp)
+add_executable(with_singleton with_singleton.cpp)
+add_executable(without_singleton_di without_singleton_di.cpp)

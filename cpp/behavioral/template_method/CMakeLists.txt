@@ -1,0 +1,4 @@
+add_executable(without_template_method without_template_method.cpp)
+add_executable(with_template_method_virtual with_template_method_virtual.cpp)
+add_executable(with_template_method_crtp with_template_method_crtp.cpp)
+add_executable(with_template_method_deducing_this with_template_method_deducing_this.cpp)
